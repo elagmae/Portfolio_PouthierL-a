@@ -28,17 +28,15 @@ const abouts=[
         flex-direction: column;
     }
 
-    @media screen and (min-width: 1200px) and (min-aspect-ratio: 3/2),
-    screen and (min-width: 900px) and (max-width: 1199px) and (orientation: landscape) {
+    @media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) {
         section
         {
             grid-template-columns:repeat(3, minmax(0, 1fr));
         }
     }
 
-    @media screen and (min-width: 768px) and (max-width: 899px),
-    screen and (min-width: 900px) and (max-width: 1199px) and (orientation: portrait),
-    screen and (min-width: 1200px) and (max-aspect-ratio: 3/2),
+    @media screen and (min-width: 768px) and (max-width: 1920px),
+    screen and (min-width: 1921px) and (max-aspect-ratio: 3/2),
     screen and (min-width: 480px) and (max-width: 767px) and (orientation: landscape) {
         section
         {
