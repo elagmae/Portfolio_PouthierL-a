@@ -1,0 +1,70 @@
+---
+interface Props 
+{
+    list: string[],
+    color?: string,
+    alignment?: string
+}
+
+const {list, color="#EBDADA", alignment="start"} = Astro.props;
+---
+
+<div class="filters" aria-label="Filtrer les projets">
+    <button type="button" data-filter-value="all" aria-pressed="true">Tous</button>
+    {list.map((item) =>
+        <button type="button" data-filter-value={item.toLowerCase()} aria-pressed="false">{item}</button>
+    )}
+</div>
+
+<style define:vars={{color:color, alignment:alignment}}>
+    .filters
+    {
+        display: flex;
+        flex-wrap:wrap;
+        gap:10px;
+        padding:10px 20px;
+        justify-content: var(--alignment);
+    }
+    button
+    {
+        background-color: var(--color);
+        border-radius: 32px;
+        border:none;
+        padding:10px 20px;
+        text-align: center;
+        margin:0;
+        font-size: clamp(1px,15px, 22px);
+        font-weight: 600;
+        cursor: pointer;
+    }
+    button[aria-pressed="true"]
+    {
+        background-color: #252525;
+        color: white;
+    }
+    button:focus-visible
+    {
+        outline: 2px solid #252525;
+        outline-offset: 3px;
+    }
+
+        /* Computer responsive */
+    @media screen and (min-width: 1921px) {
+        .filters
+        {
+            justify-content: end !important;
+        }
+    }
+
+    /* Tablet responsive */
+    @media screen and (min-width: 768px) and (max-width: 1920px) {
+        .filters
+        {
+            justify-content: end !important;
+        }
+    }
+</style>
+
+<script>
+    import "../../scripts/filter-behaviour.js";
+</script>

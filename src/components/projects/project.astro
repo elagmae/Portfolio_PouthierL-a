@@ -1,0 +1,24 @@
+---
+interface Props {
+    name:string;
+    id:string;
+}
+
+import Page from "../../pages/project.astro";
+
+const {name, id} = Astro.props;
+---
+<a class="project" href={`/project?id=${id}`}></a>
+
+<style>
+    
+a
+{
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.8;
+    background-color: #97C4D5;
+    box-sizing: border-box;
+}
+
+</style>

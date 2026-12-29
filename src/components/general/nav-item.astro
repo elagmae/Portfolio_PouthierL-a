@@ -1,0 +1,29 @@
+---
+interface Props {
+    name: string;
+    icon: string;
+    link:string;
+}
+
+const {name, icon, link} = Astro.props;
+---
+
+<a href={link}>
+    <img src={icon} alt={name}>
+</a>
+
+<style>
+
+    a
+    {
+        background-color: none;
+        text-decoration: none;
+    }
+
+    img
+    {
+        height:100%;
+        width:auto;
+    }
+
+</style>

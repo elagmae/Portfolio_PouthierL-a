@@ -1,0 +1,89 @@
+---
+import List from "../general/list.astro";
+const skills = ["Unity/C#", "UX/UI", "Game Design"];
+---
+
+<main>
+    <img src="hero/Avatar.png" alt="avatar">
+    <div>
+        <h2>{"<"}Developer, problem solver & creator. /{">"}</h2>
+        <List
+        id="skills"
+        list={skills}
+        alignment="center"/>
+        <p>Je conçois et développe des expériences interactives, des systèmes de gameplay et des interfaces.</p>
+    </div>
+    <img id="drawing" src="hero/Avatar.png" alt="">
+</main>
+
+<style>
+
+    #drawing
+    {
+        display:none;
+    }
+
+    div
+    {
+        z-index: 1;
+    }
+
+    main
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items:center;
+        justify-content: center;
+        padding:10px 20px;
+        border-bottom: solid 1px #9E9B9A;
+    }
+
+    img
+    {
+        padding:10px 20px;
+    }
+
+    h2
+    {
+        font-size: clamp(1px,40px, 60px);
+        margin:0;
+        text-align:center;
+        font-weight:bolder;
+        padding:10px 20px;
+    }
+
+    p
+    {
+        text-align:center;
+        margin:0;
+        padding:10px 20px;
+        font-size: clamp(1px,20px, 35px);
+    }
+
+    @media screen and (min-width: 1921px) {
+        main
+        {
+            position:relative;
+            justify-content:flex-start;
+        }
+
+        p, h2
+        {
+            text-align:left;
+        }
+
+        #drawing
+        {
+            position: absolute;
+            display:block;
+            height:100%;
+            width:auto;
+            object-fit:contain;
+            top:0;
+            right:0;
+            padding:0;
+        }
+    }
+
+</style>

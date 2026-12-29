@@ -1,0 +1,66 @@
+---
+interface Props {
+    diploma:string,
+    building:string,
+    description:string,
+    date:string
+}
+
+const {diploma, building, description, date} = Astro.props;
+---
+
+<div>
+    <hgroup>
+        <h5>{diploma}</h5>
+        <h6>{building}</h6>
+        <>
+        <p>{description}</p>
+        </>
+    </hgroup>
+    <h7>{date}</h7>
+</div>
+
+<style>
+div
+{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background-color: #EBDADA;
+    height:fit-content;
+    padding:10px 20px;
+}
+
+h5
+{
+    font-size: clamp(1px,22px, 30px);
+}
+
+h6
+{
+    font-size: clamp(1px,18px, 22px);
+    font-weight: lighter;
+    font-style:italic;
+}
+
+p
+{
+    font-size: clamp(1px,18px, 22px);
+    margin: 15px 0 0 0;
+}
+
+h6, h5, h7
+{
+    margin:0;
+    padding:0;
+}
+
+h7
+{
+    text-align: end;
+    font-size: clamp(1px,15px, 19px);
+    font-weight: lighter;
+    font-style:italic;
+    color:#5D5857;
+}
+</style>

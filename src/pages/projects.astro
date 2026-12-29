@@ -1,0 +1,26 @@
+---
+import { Font } from 'astro:assets';
+import Header from "../components/general/header.astro";
+import Projects from "../components/projects/all-projects.astro";
+
+import "../css/global.css";
+
+const nav = [
+	{name:"Back to main", icon:"icons/Back.svg", link:"/"},
+]
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<Font cssVariable="--font-inter" preload />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Portfolio</title>
+	</head>
+	<body>
+		<Header
+		navigation={nav}/>
+        <Projects/>
+	</body>
+</html>

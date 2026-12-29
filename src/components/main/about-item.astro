@@ -1,0 +1,72 @@
+---
+interface Props {
+    icon:string;
+    title:string;
+    description:string;
+    link:string;
+}
+
+const {icon, title, description, link} = Astro.props;
+const arrow = "icons/Arrow.svg";
+---
+<a href={link}>
+    <hgroup>
+        <img src={icon} alt="">
+        <div>
+            <h4>
+                {title}
+            </h4>
+            <p>
+                {description}
+            </p>
+        </div>
+    </hgroup>
+    <img class="arrow" src={arrow} alt="">
+</a>
+
+<style>
+
+    a
+    {
+        display: flex;
+        background-color: #EDD7D7;
+        text-decoration: none;
+        color:black;
+        justify-content: space-between;
+        align-items:center;
+        padding:10px 20px;
+    }
+
+    hgroup
+    {
+        display: flex;
+        height:auto-fill;
+        margin:0;
+        gap:20px;
+        width:100%;
+        align-items:center;
+    }
+
+    h4
+    {
+        margin:0;
+        padding:0;
+        font-size: clamp(1px,25px, 35px);
+        text-overflow: ellipsis;
+    }
+
+    p
+    {
+        margin:0;
+        padding:0;
+        font-size: clamp(1px,16px, 22px);
+        text-overflow: ellipsis;
+    }
+
+    img
+    {
+        aspect-ratio: 1;
+        align-self: center;
+    }
+
+</style>

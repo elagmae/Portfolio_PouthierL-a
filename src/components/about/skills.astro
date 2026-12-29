@@ -1,0 +1,40 @@
+---
+import SectionTitle from "../general/section-title.astro";
+import List from "../general/list.astro";
+
+const hardSkills=[
+    "C#", "UI/UX", "Game Design", "Blueprints"
+]
+const softSkills=[
+    "Organisation", "Autonomie", "Communication", "Rigueur"
+]
+
+const softwares=[
+    "Unity", "Adobe Illustrator", "UE5", "Notion", "Jira/Trello", "Office 365"
+]
+---
+
+<>
+    <SectionTitle name="✦ Compétences" date=""/>
+    <section>
+        <List
+        list={hardSkills}
+        color="#EBDADA"
+        alignment="start"/>
+
+        <List
+        list={softSkills}
+        color="#97C4D5"/>
+
+        <List
+        list={softwares}
+        color="#D3C1E3"/>
+    </section>
+</>
+
+<style>
+    section
+    {
+        padding:0px 20px;
+    }
+</style>

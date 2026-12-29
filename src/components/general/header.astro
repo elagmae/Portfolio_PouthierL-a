@@ -1,0 +1,35 @@
+---
+import NavBar from "./nav-bar.astro"
+
+interface Props {
+    navigation:
+    {name:string, icon:string, link:string}[]
+}
+
+const navigation = Astro.props;
+---
+
+<header>
+    <h1> Léa Pouthier </h1>
+    <NavBar items={navigation.navigation}/>
+</header>
+
+<style>
+    header
+    {
+        position:relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height:5vh;
+
+        padding:10px 20px;
+        border-bottom: solid 1px #9E9B9A;
+    }
+
+    h1
+    {
+        font-size: clamp(1px, 25px, 35px);
+    }
+
+</style>

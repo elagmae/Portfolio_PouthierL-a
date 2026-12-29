@@ -1,0 +1,40 @@
+---
+interface Props {
+    name:string;
+    date:string;
+}
+
+import Divider from "./divider.astro";
+const {name, date} = Astro.props;
+---
+
+<header>
+    <h3>{name}</h3>
+    <Divider/>
+    <h6>{date}</h6>
+</header>
+
+<style>
+    section
+    {
+        margin:0;
+        padding:0;
+    }
+
+    header
+    {
+        display: flex;
+        padding: 10px 20px;
+        gap: 20px;
+        align-items:center;
+        margin:0;
+    }
+
+    h3
+    {
+        margin:0;
+        padding:0;
+        font-size: clamp(1px,25px, 35px);
+    }
+
+</style>

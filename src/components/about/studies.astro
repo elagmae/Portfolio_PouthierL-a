@@ -1,0 +1,33 @@
+---
+import SectionTitle from "../general/section-title.astro";
+import StudyItem from "./study-item.astro";
+
+const studies = [
+    {diploma:"Baccalauréat Général & Technologique", building:"Nicolas Appert", description:"Spécialités NSI, Maths, LCCE - Option SI", date:"2021-2023"},
+    {diploma:"Bac+3 Game Design", building:"e-artsup", description:"Spécialités Programmation - UX/UI", date:"2023 - 2026"}
+]
+---
+<>
+    <SectionTitle name="✦ Parcours" date="2021-2026"/>
+    <section>
+
+        {studies.map(item =>(
+            <StudyItem
+            diploma={item.diploma}
+            building={item.building}
+            description={item.description}
+            date={item.date}/>
+        ))}
+    </section>
+</>
+
+<style>
+    section
+    {
+        margin:0;
+        padding:10px 20px;
+        display: flex;
+        flex-direction: column;
+        gap:20px;
+    }
+</style>

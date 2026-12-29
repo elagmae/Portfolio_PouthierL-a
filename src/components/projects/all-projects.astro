@@ -1,0 +1,62 @@
+---
+import Data from "../../data/projects.json";
+
+import Project from "./project.astro";
+import SectionTitle from "../general/section-title.astro";
+import Filter from "./filter.astro";
+
+const filters = ["Unity", "Unreal"];
+---
+
+<section data-project-filter>
+    <SectionTitle name="✦ Projets" date="2023-2026"/>
+    <Filter list={filters} alignment="center"/>
+    <div class="projects-grid">
+        {Data.projects.map(item => (
+            <div class="project-card" data-project-tags={item.tags?.join(",") ?? ""}>
+                <Project
+                name={item.name}
+                id={item.id}/>
+            </div>
+        ))}
+    </div>
+
+</section>
+
+<style>
+
+    .projects-grid
+    {
+        margin: 0;
+        display: grid;
+        padding: 10px 20px 20px 20px;
+        gap:20px;
+        border-bottom: solid 1px #9E9B9A;
+        box-sizing: border-box;
+    }
+
+    /* Computer responsive */
+    @media screen and (min-width: 1921px) {
+        .projects-grid {
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto auto auto;
+        }
+    }
+
+    /* Tablet responsive */
+    @media screen and (min-width: 768px) and (max-width: 1920px) {
+        .projects-grid {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+        }
+    }
+
+    /* Mobile responsive */
+    @media screen and (max-width: 767px) {
+        .projects-grid {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+        }
+    }
+
+</style>

@@ -1,0 +1,48 @@
+---
+import About from "./about-item.astro";
+
+const abouts=[
+    {icon:"icons/Persona.svg", title:"About me", description:"Mon parcours et mes compétences", link:"/about"},
+    {icon:"icons/Folder.svg", title:"More of my work", description:"Mes projets et mes documentations", link:"/projects"},
+    {icon:"icons/Message.svg", title:"Let's connect", description:"Je suis toujours prête à discuter", link:"mailto:lea.pouthier@gmail.com"},
+]
+---
+
+<section>
+    {abouts.map(item =>(
+        <About
+        icon={item.icon}
+        title={item.title}
+        description={item.description}
+        link={item.link}/>
+    ))}
+</section>
+
+<style>
+    section
+    {
+        margin:0;
+        padding:20px;
+        display: grid;
+        gap:20px;
+        flex-direction: column;
+    }
+
+    @media screen and (min-width: 1200px) and (min-aspect-ratio: 3/2),
+    screen and (min-width: 900px) and (max-width: 1199px) and (orientation: landscape) {
+        section
+        {
+            grid-template-columns:repeat(3, minmax(0, 1fr));
+        }
+    }
+
+    @media screen and (min-width: 768px) and (max-width: 899px),
+    screen and (min-width: 900px) and (max-width: 1199px) and (orientation: portrait),
+    screen and (min-width: 1200px) and (max-aspect-ratio: 3/2),
+    screen and (min-width: 480px) and (max-width: 767px) and (orientation: landscape) {
+        section
+        {
+            grid-template-columns:repeat(2, minmax(0, 1fr));
+        }
+    }
+</style>
