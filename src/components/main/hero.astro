@@ -1,10 +1,11 @@
 ---
 import List from "../general/list.astro";
 const skills = ["Unity/C#", "UX/UI", "Game Design"];
+const avatar = `${import.meta.env.BASE_URL}hero/Avatar.png`;
 ---
 
 <main>
-    <img src="hero/Avatar.png" alt="avatar">
+    <img src={avatar} alt="avatar">
     <div>
         <h2>{"<"}Developer, problem solver & creator. /{">"}</h2>
         <List
@@ -13,7 +14,7 @@ const skills = ["Unity/C#", "UX/UI", "Game Design"];
         alignment="center"/>
         <p>Je conçois et développe des expériences interactives, des systèmes de gameplay et des interfaces.</p>
     </div>
-    <img id="drawing" src="hero/Avatar.png" alt="">
+    <img id="drawing" src={avatar} alt="">
 </main>
 
 <style>

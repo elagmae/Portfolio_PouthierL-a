@@ -2,8 +2,8 @@
 import About from "./about-item.astro";
 
 const abouts=[
-    {icon:"icons/Persona.svg", title:"About me", description:"Mon parcours et mes compétences", link:"/about"},
-    {icon:"icons/Folder.svg", title:"More of my work", description:"Mes projets et mes documentations", link:"/projects"},
+    {icon:"icons/Persona.svg", title:"About me", description:"Mon parcours et mes compétences", link:`${import.meta.env.BASE_URL}about/`},
+    {icon:"icons/Folder.svg", title:"More of my work", description:"Mes projets et mes documentations", link:`${import.meta.env.BASE_URL}projects/`},
     {icon:"icons/Message.svg", title:"Let's connect", description:"Je suis toujours prête à discuter", link:"mailto:lea.pouthier@gmail.com"},
 ]
 ---

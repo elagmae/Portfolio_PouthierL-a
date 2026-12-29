@@ -7,11 +7,12 @@ interface Props {
 }
 
 const {icon, title, description, link} = Astro.props;
-const arrow = "icons/Arrow.svg";
+const base = import.meta.env.BASE_URL;
+const arrow = `${base}icons/Arrow.svg`;
 ---
 <a href={link}>
     <hgroup>
-        <img src={icon} alt="">
+        <img src={`${base}${icon}`} alt="">
         <div>
             <h4>
                 {title}

@@ -9,7 +9,7 @@ const {name, icon, link} = Astro.props;
 ---
 
 <a href={link}>
-    <img src={icon} alt={name}>
+    <img src={`${import.meta.env.BASE_URL}${icon}`} alt={name}>
 </a>
 
 <style>
