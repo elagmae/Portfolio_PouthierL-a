@@ -9,7 +9,7 @@ const project = Data.projects.find(
 );
 
 window.SendToLink = function(link) {
-    window.open(link, "_blank");
+    window.open(link);
 };
 
 if (project) {
