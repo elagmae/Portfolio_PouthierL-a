@@ -35,8 +35,7 @@ const filters = ["Unity", "Unreal"];
         box-sizing: border-box;
     }
 
-    /* Computer responsive */
-    @media screen and (min-width: 1921px) {
+    @media screen and (min-width: 1200px) and (min-aspect-ratio: 1) {
         .projects-grid {
             grid-template-columns: 1fr 1fr 1fr;
             grid-template-rows: auto auto auto;
@@ -44,7 +43,7 @@ const filters = ["Unity", "Unreal"];
     }
 
     /* Tablet responsive */
-    @media screen and (min-width: 768px) and (max-width: 1920px) {
+    @media screen and (min-width: 768px) and (max-width: 1199px) {
         .projects-grid {
             grid-template-columns: 1fr 1fr;
             grid-template-rows: auto auto;

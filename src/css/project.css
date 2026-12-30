@@ -2,6 +2,8 @@
 {
     display: flex;
     flex-wrap: wrap;
+    justify-self: center;
+    justify-content: center;
     padding:10px 20px;
 }
 
@@ -16,6 +18,7 @@ main
     flex-direction: column;
     justify-self: center;
     text-align: center;
+    width:100%;
 }
 
 section
@@ -79,25 +82,29 @@ section {
 }
 
 /* Computer responsive */
-@media screen and (min-width: 1921px) {
+@media screen and (min-width: 1100px) and (min-aspect-ratio: 1) {
     section {
         grid-template-columns: 7fr 3fr;
         grid-template-rows: auto;
     }
-}
 
-/* Tablet responsive */
-@media screen and (min-width: 768px) and (max-width: 1920px) {
-    section {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
+    hgroup
+    {
+        display: flex;
+        width:100%;
     }
-}
 
-/* Mobile responsive */
-@media screen and (max-width: 767px) {
-    section {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
+    h6
+    {
+        text-align: left;
+    }
+
+    #bubbles
+    {
+        display: flex;
+        flex-wrap: wrap;
+        width:100%;
+        justify-content:flex-end;
+        padding:10px 20px;
     }
 }

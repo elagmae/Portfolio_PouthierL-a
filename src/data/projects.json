@@ -7,7 +7,8 @@
       "scope":["10 personnes", "8 mois"],
       "name": "Projet 1",
       "description":"Description 1",
-      "contributions":"Aliquam convallis sollicitudin purus. Praesent aliquam, enim at fermentum mollis, ligula massa adipiscing nisl, ac euismod nibh nisl eu lectus. Fusce vulputate sem at sapien. Vivamus leo. Aliquam euismod libero eu enim. Nulla nec felis sed leo placerat imperdiet. Aenean suscipit nulla in justo. Suspendisse cursus rutrum augue. Nulla tincidunt tincidunt mi. Curabitur iaculis, lorem vel rhoncus faucibus, felis magna fermentum augue, et ultricies lacus lorem varius purus. Curabitur eu amet.",
+      "cover":"",
+      "contributions":"Contributions 1",
       "conclusion":"Conclusion 1",
       "links":[
         {"name":"Link 1", "visual":"Link.png", "link":""},
@@ -25,7 +26,8 @@
       "scope":["5 personnes", "2 mois"],
       "name": "Projet 2",
       "description":"Description 2",
-      "contributions":"Aliquam convallis sollicitudin purus. Praesent aliquam, enim at fermentum mollis, ligula massa adipiscing nisl, ac euismod nibh nisl eu lectus. Fusce vulputate sem at sapien. Vivamus leo. Aliquam euismod libero eu enim. Nulla nec felis sed leo placerat imperdiet. Aenean suscipit nulla in justo. Suspendisse cursus rutrum augue. Nulla tincidunt tincidunt mi. Curabitur iaculis, lorem vel rhoncus faucibus, felis magna fermentum augue, et ultricies lacus lorem varius purus. Curabitur eu amet.",
+      "cover":"",
+      "contributions":"Contributions 2",
       "conclusion":"Conclusion 2",
       "links":[
         {"name":"Link 2", "visual":"Link.png", "link":""},
@@ -43,7 +45,8 @@
       "scope":["9 personnes", "1 mois"],
       "name": "Projet 3",
       "description":"Description 3",
-      "contributions":"Aliquam convallis sollicitudin purus. Praesent aliquam, enim at fermentum mollis, ligula massa adipiscing nisl, ac euismod nibh nisl eu lectus. Fusce vulputate sem at sapien. Vivamus leo. Aliquam euismod libero eu enim. Nulla nec felis sed leo placerat imperdiet. Aenean suscipit nulla in justo. Suspendisse cursus rutrum augue. Nulla tincidunt tincidunt mi. Curabitur iaculis, lorem vel rhoncus faucibus, felis magna fermentum augue, et ultricies lacus lorem varius purus. Curabitur eu amet.",
+      "cover":"",
+      "contributions":"Contributions 3",
       "conclusion":"Conclusion 3",
       "links":[
         {"name":"Link 3", "visual":"Link.png", "link":""},
