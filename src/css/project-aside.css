@@ -6,6 +6,8 @@
     padding-top:20px !important;
     
     justify-self: center;
+    justify-content: center;
+    justify-items: center;
     text-align: center;
     gap:20px;
     width: 90%;
