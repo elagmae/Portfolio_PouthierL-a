@@ -8,10 +8,9 @@ const project = Data.projects.find(
 	item => item.id === id
 );
 
-function SendToLink(link)
-{
-	window.open(link, "_blank");
-}
+window.SendToLink = function(link) {
+    window.open(link, "_blank");
+};
 
 if (project) {
 
@@ -40,7 +39,7 @@ if (project) {
 
 	linksContainer.innerHTML = project.links.map(link => `
 		<a href="${link.link}" class="link">
-			<button onclick=${SendToLink(link.link)}><img src="${base}icons/Back.svg"></button>
+			<button onclick="SendToLink('${link.link}')"><img src="${base}icons/Back.svg"></button>
 			<img src=${base + "projects/links/" + link.visual} alt=${link.name} />
 			<h6>${link.name}</h6>
 		</a>
