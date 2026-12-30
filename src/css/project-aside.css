@@ -43,6 +43,7 @@
 #links h6
 {
     text-decoration: underline;
+    text-align: center;
 }
 
 .link img:not(button img), .visual img
