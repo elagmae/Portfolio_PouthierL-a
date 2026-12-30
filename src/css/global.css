@@ -1,3 +1,15 @@
+*,
+*::before,
+*::after
+{
+    box-sizing: border-box;
+}
+
+html
+{
+    width: 100%;
+}
+
 body
 {
     box-sizing: border-box;
@@ -12,66 +24,11 @@ body
 @media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) {
     body.page-home
     {
-        min-height:100vh;
-        min-height:100dvh;
+        height:100%;
         margin:0;
         padding:0;
         display:flex;
         flex-direction:column;
-    }
-
-    body.page-home > :not(header)
-    {
-        flex-grow:1;
-    }
-
-    body.page-home > header
-    {
-        flex-shrink:0;
-    }
-
-    body.page-home > main
-    {
-        flex-grow:1.1;
-    }
-
-    body.page-home > section:first-of-type
-    {
-        flex-grow:1.9;
-    }
-
-    body.page-home > section:last-of-type
-    {
-        flex-grow:1;
-    }
-
-}
-
-@media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) and (max-height: 960px) {
-    body.page-home > section:first-of-type
-    {
-        flex-grow:1.8;
-    }
-}
-
-@media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) and (max-height: 860px) {
-    body.page-home > section:first-of-type
-    {
-        flex-grow:1.7;
-    }
-}
-
-@media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) and (max-height: 760px) {
-    body.page-home > section:first-of-type
-    {
-        flex-grow:1.6;
-    }
-}
-
-@media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) and (max-height: 660px) {
-    body.page-home > section:first-of-type
-    {
-        flex-grow:1.5;
     }
 }
 

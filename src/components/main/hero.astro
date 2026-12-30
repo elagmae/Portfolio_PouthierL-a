@@ -38,6 +38,7 @@ const avatar = `${import.meta.env.BASE_URL}hero/Avatar.png`;
         justify-content: center;
         padding:10px 20px;
         border-bottom: solid 1px #9E9B9A;
+        width: 100%;
     }
 
     img
@@ -62,7 +63,8 @@ const avatar = `${import.meta.env.BASE_URL}hero/Avatar.png`;
         font-size: clamp(1px,20px, 35px);
     }
 
-    @media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) {
+    /* Computer responsive */
+    @media screen and (min-width: 1100px) and (min-aspect-ratio: 1) {
         main
         {
             position:relative;
@@ -72,8 +74,12 @@ const avatar = `${import.meta.env.BASE_URL}hero/Avatar.png`;
         p, h2
         {
             text-align:left;
+            max-width: 700px;
         }
+    }
 
+    @media screen and (min-width:1400px)
+    {
         #drawing
         {
             position:absolute;

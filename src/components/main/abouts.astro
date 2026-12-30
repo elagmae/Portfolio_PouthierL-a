@@ -28,19 +28,12 @@ const abouts=[
         flex-direction: column;
     }
 
-    @media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) {
+    /* Computer responsive */
+    @media screen and (min-width: 1300px) and (min-aspect-ratio: 1) {
         section
         {
             grid-template-columns:repeat(3, minmax(0, 1fr));
         }
     }
 
-    @media screen and (min-width: 768px) and (max-width: 1920px),
-    screen and (min-width: 1921px) and (max-aspect-ratio: 3/2),
-    screen and (min-width: 480px) and (max-width: 767px) and (orientation: landscape) {
-        section
-        {
-            grid-template-columns:repeat(2, minmax(0, 1fr));
-        }
-    }
 </style>

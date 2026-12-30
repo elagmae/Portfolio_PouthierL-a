@@ -32,7 +32,8 @@ Data.projects.length = 3;
         box-sizing: border-box;
     }
 
-    @media screen and (min-width: 1921px) and (min-aspect-ratio: 3/2) {
+    /* Computer responsive */
+    @media screen and (min-width: 1100px) and (min-aspect-ratio: 1) {
         section
         {
             display:flex;
@@ -57,15 +58,6 @@ Data.projects.length = 3;
             height:100%;
             min-width: 0;
             box-sizing: border-box;
-        }
-    }
-
-    @media screen and (min-width: 768px) and (max-width: 1920px),
-    screen and (min-width: 1921px) and (max-aspect-ratio: 3/2),
-    screen and (min-width: 480px) and (max-width: 767px) and (orientation: landscape) {
-        div
-        {
-            grid-template-columns:repeat(2, minmax(0, 1fr));
         }
     }
 
